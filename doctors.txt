@@ -1,0 +1,5 @@
+101,Dr. Ayesha Siddiqui,Cardiology,03501234567,doc101,2000.00
+102,Dr. Bilal Chaudhry,Neurology,03601234567,doc102,2500.00
+103,Dr. Nadia Iqbal,Dermatology,03701234567,doc103,1500.00
+104,Dr. Kamran Malik,Orthopedics,03801234567,doc104,1800.00
+105,Dr. Sana Javed,Pediatrics,03901234567,doc105,1200.00

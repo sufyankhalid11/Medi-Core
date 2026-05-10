@@ -1,0 +1,4 @@
+2,Sara Khan,32,Female,03112345678,sara456,8500.00
+3,Ahmed Raza,45,Male,03221234567,ahmed789,3200.00
+4,Fatima Malik,28,Female,03331234567,fatima321,12000.00
+5,Usman Tariq,60,Male,03441234567,usman654,1500.00
